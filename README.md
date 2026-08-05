@@ -21,7 +21,7 @@ This repo ships with a complete benchmark run: 60 tasks (20 easy / 20 medium / 2
 | classifier | 71.7% | 0.073875 | 1236 | 9042 | 23.3% | 28.3% | 19.595 |
 | **oracle** | **100.0%** | **0.010752** | 1424 | 5192 | 0.0% | 0.0% | 1.000 |
 
-Three findings worth pulling out (full table and chart notes in [`reports/summary.md`](reports/summary.md)):
+Three findings worth pulling out (the full generated report lives in [`reports/summary.md`](reports/summary.md), chart in [`reports/frontier.svg`](reports/frontier.svg) — both produced offline by `npm start -- report`):
 
 - **The routing prize is large.** The oracle passes all 60 tasks for $0.011 — 4.8× cheaper than the cheapest always-passing fixed config (`mini-hi`, $0.052) and 63× cheaper than `full-hi`. Most tasks genuinely pass on the smallest model at minimal effort; perfect routing captures all of it.
 - **Cascade never escalated — the honest negative result.** Its structural checks (which cannot peek at ground truth) pass whenever an answer is *well-formed*, and the cheap config's misses are all confidently wrong rather than malformed. A structure-only cascade rides `fixed:nano`'s exact cost and pass rate.
@@ -57,6 +57,17 @@ A cold-cache `run` makes 60 tasks × 5 configs = **300 API calls** (the full run
 ### Bringing your own Azure resource
 
 `data/configs.json` maps config ids to deployment names (`gpt-5-nano`, `gpt-5-mini`, `gpt-5`) and sets `api_version` (`2025-01-01-preview` — new enough to accept `reasoning_effort`). Point the env vars at any Azure OpenAI resource with deployments by those names, or edit the deployment names to match yours. Note that a config with effort `"none"` sends `reasoning_effort: "minimal"` on the wire — gpt-5-family models default to *medium* effort when the parameter is omitted, which would silently inflate the cheap tiers.
+
+### Routing policies — what v1 says
+
+Policies are versioned YAML files consumed only by `eval` and `report` (never by `run` — routing is simulated against the cache). The policy's `version` field is stamped into every `data/decisions.jsonl` row as `policy_version`, so results always trace back to the policy that produced them. Files are parsed by a hand-rolled YAML-subset parser (`src/core/policy.ts`): comments, 2-space indentation, and block lists only.
+
+The shipped [`policies/v1.yaml`](policies/v1.yaml) configures the two adaptive strategies:
+
+- **`cascade`** — an escalation ladder `nano → mini → full`, tried cheapest-first, plus a structural check with `min_length: 1`: any non-empty response counts as structurally sound (exact-grader answers can legitimately be a single character, so a higher floor would force spurious escalations). The shipped run shows the consequence: cascade **never escalated**, because the cheap config's wrong answers were all well-formed — structural inspection can't catch "confidently wrong." Raising `min_length` or adding stricter checks is the first lever to experiment with.
+- **`classifier`** — routes on prompt-derived difficulty: each prompt gets a feature-based score (range 0–13), and `thresholds` map it onto the ladder — score ≤ `easy_max` (2) → first rung, between → middle rung, ≥ `hard_min` (5) → last rung. `seed: 42` and `train_split: 0.5` drive the seeded PRNG behind the honest 50/50 train/eval split; the comparison table footnotes the held-out-only pass rate.
+
+The YAML file itself is commented knob-by-knob and is the source of truth.
 
 ### The task-set verification gate
 
@@ -101,6 +112,22 @@ Outputs land in:
 npm test        # node:test suite
 npm run build   # tsc type-check + emit
 ```
+
+## Docs & extending
+
+Where everything lives:
+
+- [`CLAUDE.md`](CLAUDE.md) — the binding spec: file schemas (`tasks.jsonl`, `cache.jsonl`, `decisions.jsonl`), the four graders' exact semantics, the `Strategy` plug-in interface, and the metric definitions. It doubles as the AI working agreement the project was built under.
+- [`PLAN.md`](PLAN.md) — the implementation plan: task breakdown, ambiguity rulings, assumptions, and explicit non-goals.
+- [`PROGRESS.txt`](PROGRESS.txt) — the per-task build log, including review verdicts and flagged rulings.
+- [`reports/summary.md`](reports/summary.md) + [`reports/frontier.svg`](reports/frontier.svg) — **the generated offline report from the shipped benchmark run.** Regenerate any time with `npm start -- report` (free, reads only the cache).
+- [`policies/v1.yaml`](policies/v1.yaml) — the shipped routing policy, explained in [Routing policies](#routing-policies--what-v1-says) above.
+
+Three ways to extend it:
+
+- **Add a routing strategy** — implement the `Strategy` interface (`src/core/types.ts`) in a new `src/core/strategies/<name>.ts`, then register it in `createAllStrategies()` in `src/core/strategies/index.ts` (name uniqueness is enforced; the oracle is deliberately *not* a strategy — it reads the answer key, which no routable strategy may do). `npm start -- eval` then scores it against the existing cache for free.
+- **Add tasks** — append lines to `data/tasks.jsonl` and put the `# STATUS: DRAFT` marker back on line 1; `run` refuses to spend money until the expected values are human-verified and the marker removed. Grader semantics are in CLAUDE.md.
+- **Try a new policy** — copy `policies/v1.yaml` to `v2.yaml`, adjust the knobs (cascade `min_length`, classifier thresholds), and run `eval --policy policies/v2.yaml` followed by `report --policy policies/v2.yaml` — entirely offline.
 
 ## License
 
