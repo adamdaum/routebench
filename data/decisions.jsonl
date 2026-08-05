@@ -1,0 +1,420 @@
+{"task_id":"t001","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000085,"pass":true}
+{"task_id":"t002","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000155,"pass":true}
+{"task_id":"t003","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000008200000000000001,"pass":true}
+{"task_id":"t004","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00001025,"pass":true}
+{"task_id":"t005","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000204,"pass":true}
+{"task_id":"t006","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000006,"pass":true}
+{"task_id":"t007","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000595,"pass":false}
+{"task_id":"t008","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t009","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000007250000000000001,"pass":true}
+{"task_id":"t010","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000955,"pass":false}
+{"task_id":"t011","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t012","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t013","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000073,"pass":true}
+{"task_id":"t014","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t015","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000132,"pass":true}
+{"task_id":"t016","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000006700000000000001,"pass":true}
+{"task_id":"t017","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t018","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000143,"pass":true}
+{"task_id":"t019","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000965,"pass":true}
+{"task_id":"t020","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000017650000000000002,"pass":true}
+{"task_id":"t021","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000007850000000000001,"pass":false}
+{"task_id":"t022","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000244,"pass":true}
+{"task_id":"t023","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000025050000000000006,"pass":true}
+{"task_id":"t024","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000675,"pass":true}
+{"task_id":"t025","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000021900000000000004,"pass":true}
+{"task_id":"t026","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000895,"pass":true}
+{"task_id":"t027","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000006650000000000001,"pass":false}
+{"task_id":"t028","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00001805,"pass":true}
+{"task_id":"t029","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000399,"pass":false}
+{"task_id":"t030","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000023400000000000003,"pass":true}
+{"task_id":"t031","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00001445,"pass":true}
+{"task_id":"t032","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000106,"pass":false}
+{"task_id":"t033","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000875,"pass":false}
+{"task_id":"t034","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000211,"pass":true}
+{"task_id":"t035","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000019700000000000005,"pass":true}
+{"task_id":"t036","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000358,"pass":true}
+{"task_id":"t037","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00007315,"pass":true}
+{"task_id":"t038","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0001253,"pass":true}
+{"task_id":"t039","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00011559999999999999,"pass":true}
+{"task_id":"t040","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00019645,"pass":true}
+{"task_id":"t041","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t042","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000248,"pass":true}
+{"task_id":"t043","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000023350000000000002,"pass":true}
+{"task_id":"t044","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000011150000000000002,"pass":false}
+{"task_id":"t045","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000016700000000000003,"pass":false}
+{"task_id":"t046","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000022450000000000004,"pass":false}
+{"task_id":"t047","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000088,"pass":false}
+{"task_id":"t048","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000017950000000000003,"pass":false}
+{"task_id":"t049","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00007405000000000001,"pass":true}
+{"task_id":"t050","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000102,"pass":true}
+{"task_id":"t051","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000021,"pass":false}
+{"task_id":"t052","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.0000105,"pass":false}
+{"task_id":"t053","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000825,"pass":false}
+{"task_id":"t054","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00001355,"pass":false}
+{"task_id":"t055","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.000024200000000000002,"pass":true}
+{"task_id":"t056","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00000765,"pass":false}
+{"task_id":"t057","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00034940000000000004,"pass":true}
+{"task_id":"t058","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00031130000000000003,"pass":true}
+{"task_id":"t059","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00051725,"pass":false}
+{"task_id":"t060","strategy":"fixed:nano","config":"nano","reason":"fixed baseline: always routes to nano","escalated":false,"policy_version":"v1","cost_usd":0.00033105000000000005,"pass":true}
+{"task_id":"t001","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000425,"pass":true}
+{"task_id":"t002","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000675,"pass":true}
+{"task_id":"t003","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000055,"pass":true}
+{"task_id":"t004","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00005125,"pass":true}
+{"task_id":"t005","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000082,"pass":true}
+{"task_id":"t006","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003,"pass":true}
+{"task_id":"t007","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00002975,"pass":false}
+{"task_id":"t008","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000069,"pass":true}
+{"task_id":"t009","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003625,"pass":true}
+{"task_id":"t010","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00004975,"pass":true}
+{"task_id":"t011","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000069,"pass":true}
+{"task_id":"t012","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000515,"pass":true}
+{"task_id":"t013","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000365,"pass":true}
+{"task_id":"t014","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00005425,"pass":false}
+{"task_id":"t015","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000066,"pass":true}
+{"task_id":"t016","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000335,"pass":true}
+{"task_id":"t017","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000555,"pass":true}
+{"task_id":"t018","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000715,"pass":true}
+{"task_id":"t019","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00004825,"pass":true}
+{"task_id":"t020","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00007625,"pass":true}
+{"task_id":"t021","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003925,"pass":true}
+{"task_id":"t022","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000108,"pass":true}
+{"task_id":"t023","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00005925,"pass":true}
+{"task_id":"t024","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003375,"pass":true}
+{"task_id":"t025","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000935,"pass":true}
+{"task_id":"t026","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00007675,"pass":true}
+{"task_id":"t027","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003325,"pass":true}
+{"task_id":"t028","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00009025,"pass":true}
+{"task_id":"t029","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000535,"pass":false}
+{"task_id":"t030","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000081,"pass":false}
+{"task_id":"t031","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00007225,"pass":true}
+{"task_id":"t032","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000053,"pass":true}
+{"task_id":"t033","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00004375,"pass":false}
+{"task_id":"t034","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0001055,"pass":true}
+{"task_id":"t035","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000605,"pass":true}
+{"task_id":"t036","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000077,"pass":true}
+{"task_id":"t037","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00045775,"pass":true}
+{"task_id":"t038","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0006385,"pass":true}
+{"task_id":"t039","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000484,"pass":true}
+{"task_id":"t040","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00071825,"pass":false}
+{"task_id":"t041","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00005425,"pass":false}
+{"task_id":"t042","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000098,"pass":true}
+{"task_id":"t043","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00010475,"pass":true}
+{"task_id":"t044","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00005375,"pass":false}
+{"task_id":"t045","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0000835,"pass":true}
+{"task_id":"t046","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00021825,"pass":true}
+{"task_id":"t047","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000044,"pass":false}
+{"task_id":"t048","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00008975,"pass":true}
+{"task_id":"t049","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00007025,"pass":false}
+{"task_id":"t050","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000051,"pass":true}
+{"task_id":"t051","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000105,"pass":false}
+{"task_id":"t052","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0002825,"pass":true}
+{"task_id":"t053","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00003925,"pass":false}
+{"task_id":"t054","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00006175,"pass":false}
+{"task_id":"t055","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.000065,"pass":true}
+{"task_id":"t056","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00004025,"pass":false}
+{"task_id":"t057","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.001239,"pass":true}
+{"task_id":"t058","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.0023605,"pass":true}
+{"task_id":"t059","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00137225,"pass":true}
+{"task_id":"t060","strategy":"fixed:mini","config":"mini","reason":"fixed baseline: always routes to mini","escalated":false,"policy_version":"v1","cost_usd":0.00120525,"pass":true}
+{"task_id":"t001","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0000425,"pass":true}
+{"task_id":"t002","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0000675,"pass":true}
+{"task_id":"t003","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000183,"pass":true}
+{"task_id":"t004","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00005125,"pass":true}
+{"task_id":"t005","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00085,"pass":true}
+{"task_id":"t006","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00019,"pass":true}
+{"task_id":"t007","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00028575,"pass":true}
+{"task_id":"t008","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000453,"pass":true}
+{"task_id":"t009","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00081025,"pass":true}
+{"task_id":"t010","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00030575,"pass":true}
+{"task_id":"t011","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000197,"pass":true}
+{"task_id":"t012","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0001795,"pass":true}
+{"task_id":"t013","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0000365,"pass":true}
+{"task_id":"t014","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00043825,"pass":true}
+{"task_id":"t015","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000578,"pass":true}
+{"task_id":"t016","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0001615,"pass":true}
+{"task_id":"t017","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0001835,"pass":true}
+{"task_id":"t018","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0001995,"pass":true}
+{"task_id":"t019","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00017625,"pass":true}
+{"task_id":"t020","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00020425,"pass":true}
+{"task_id":"t021","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00029525,"pass":true}
+{"task_id":"t022","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000492,"pass":true}
+{"task_id":"t023","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00032525,"pass":true}
+{"task_id":"t024","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00080175,"pass":true}
+{"task_id":"t025","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0008615,"pass":true}
+{"task_id":"t026","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00059075,"pass":true}
+{"task_id":"t027","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00041725,"pass":true}
+{"task_id":"t028","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00021825,"pass":true}
+{"task_id":"t029","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0002995,"pass":true}
+{"task_id":"t030","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000469,"pass":true}
+{"task_id":"t031","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00084025,"pass":true}
+{"task_id":"t032","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000309,"pass":true}
+{"task_id":"t033","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00055575,"pass":true}
+{"task_id":"t034","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0011495,"pass":true}
+{"task_id":"t035","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0004925,"pass":true}
+{"task_id":"t036","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000327,"pass":true}
+{"task_id":"t037","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00143975,"pass":true}
+{"task_id":"t038","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0016565,"pass":true}
+{"task_id":"t039","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00183,"pass":true}
+{"task_id":"t040","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00199225,"pass":true}
+{"task_id":"t041","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00069425,"pass":true}
+{"task_id":"t042","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00061,"pass":true}
+{"task_id":"t043","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00087075,"pass":true}
+{"task_id":"t044","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00043975,"pass":true}
+{"task_id":"t045","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0005955,"pass":true}
+{"task_id":"t046","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00124025,"pass":true}
+{"task_id":"t047","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000428,"pass":true}
+{"task_id":"t048","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00072975,"pass":true}
+{"task_id":"t049","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00045025,"pass":true}
+{"task_id":"t050","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000051,"pass":true}
+{"task_id":"t051","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000873,"pass":true}
+{"task_id":"t052","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0081325,"pass":true}
+{"task_id":"t053","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00080725,"pass":true}
+{"task_id":"t054","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00082975,"pass":true}
+{"task_id":"t055","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.000489,"pass":true}
+{"task_id":"t056","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00080625,"pass":true}
+{"task_id":"t057","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.003563,"pass":true}
+{"task_id":"t058","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.0031425,"pass":true}
+{"task_id":"t059","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00334025,"pass":true}
+{"task_id":"t060","strategy":"fixed:mini-hi","config":"mini-hi","reason":"fixed baseline: always routes to mini-hi","escalated":false,"policy_version":"v1","cost_usd":0.00274925,"pass":true}
+{"task_id":"t001","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0002125,"pass":true}
+{"task_id":"t002","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0003375,"pass":true}
+{"task_id":"t003","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.000275,"pass":true}
+{"task_id":"t004","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00025625,"pass":true}
+{"task_id":"t005","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00105,"pass":true}
+{"task_id":"t006","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0008,"pass":true}
+{"task_id":"t007","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00398875,"pass":true}
+{"task_id":"t008","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.000985,"pass":true}
+{"task_id":"t009","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00155125,"pass":true}
+{"task_id":"t010","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00024875,"pass":true}
+{"task_id":"t011","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.001035,"pass":true}
+{"task_id":"t012","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0008775,"pass":true}
+{"task_id":"t013","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0001825,"pass":true}
+{"task_id":"t014","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00158125,"pass":true}
+{"task_id":"t015","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00221,"pass":true}
+{"task_id":"t016","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0001675,"pass":true}
+{"task_id":"t017","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0002775,"pass":true}
+{"task_id":"t018","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0009975,"pass":true}
+{"task_id":"t019","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00024125,"pass":true}
+{"task_id":"t020","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00038125,"pass":true}
+{"task_id":"t021","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00083625,"pass":true}
+{"task_id":"t022","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00189,"pass":true}
+{"task_id":"t023","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00227625,"pass":true}
+{"task_id":"t024","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00464875,"pass":true}
+{"task_id":"t025","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0024175,"pass":true}
+{"task_id":"t026","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00294375,"pass":true}
+{"task_id":"t027","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00336625,"pass":true}
+{"task_id":"t028","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00173125,"pass":true}
+{"task_id":"t029","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0008575,"pass":true}
+{"task_id":"t030","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.001695,"pass":true}
+{"task_id":"t031","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00356125,"pass":true}
+{"task_id":"t032","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.001545,"pass":true}
+{"task_id":"t033","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00149875,"pass":true}
+{"task_id":"t034","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0012175,"pass":true}
+{"task_id":"t035","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0017025,"pass":true}
+{"task_id":"t036","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.001005,"pass":true}
+{"task_id":"t037","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00560875,"pass":true}
+{"task_id":"t038","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0060025,"pass":true}
+{"task_id":"t039","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0025,"pass":true}
+{"task_id":"t040","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00540125,"pass":true}
+{"task_id":"t041","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00155125,"pass":true}
+{"task_id":"t042","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00305,"pass":true}
+{"task_id":"t043","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00436375,"pass":true}
+{"task_id":"t044","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00219875,"pass":true}
+{"task_id":"t045","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0010575,"pass":true}
+{"task_id":"t046","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00436125,"pass":true}
+{"task_id":"t047","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0015,"pass":true}
+{"task_id":"t048","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00428875,"pass":true}
+{"task_id":"t049","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00225125,"pass":true}
+{"task_id":"t050","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.000255,"pass":true}
+{"task_id":"t051","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.002445,"pass":true}
+{"task_id":"t052","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0105425,"pass":true}
+{"task_id":"t053","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00275625,"pass":true}
+{"task_id":"t054","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00350875,"pass":true}
+{"task_id":"t055","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.002455,"pass":true}
+{"task_id":"t056","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00211125,"pass":true}
+{"task_id":"t057","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.007165,"pass":true}
+{"task_id":"t058","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.0249925,"pass":true}
+{"task_id":"t059","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.01239125,"pass":true}
+{"task_id":"t060","strategy":"fixed:full","config":"full","reason":"fixed baseline: always routes to full","escalated":false,"policy_version":"v1","cost_usd":0.00822625,"pass":true}
+{"task_id":"t001","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0008525,"pass":true}
+{"task_id":"t002","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0016175,"pass":true}
+{"task_id":"t003","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.002195,"pass":true}
+{"task_id":"t004","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00409625,"pass":true}
+{"task_id":"t005","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00553,"pass":true}
+{"task_id":"t006","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00463,"pass":true}
+{"task_id":"t007","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.01614875,"pass":true}
+{"task_id":"t008","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.003545,"pass":true}
+{"task_id":"t009","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00475125,"pass":true}
+{"task_id":"t010","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00152875,"pass":true}
+{"task_id":"t011","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.001035,"pass":true}
+{"task_id":"t012","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0015175,"pass":true}
+{"task_id":"t013","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0001825,"pass":true}
+{"task_id":"t014","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00731125,"pass":true}
+{"task_id":"t015","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0029,"pass":true}
+{"task_id":"t016","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0020875,"pass":true}
+{"task_id":"t017","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0034775,"pass":true}
+{"task_id":"t018","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0016375,"pass":true}
+{"task_id":"t019","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00152125,"pass":true}
+{"task_id":"t020","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00230125,"pass":true}
+{"task_id":"t021","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00275625,"pass":true}
+{"task_id":"t022","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00509,"pass":true}
+{"task_id":"t023","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00995625,"pass":true}
+{"task_id":"t024","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00784875,"pass":true}
+{"task_id":"t025","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0280175,"pass":true}
+{"task_id":"t026","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00867375,"pass":true}
+{"task_id":"t027","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00400625,"pass":true}
+{"task_id":"t028","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00237125,"pass":true}
+{"task_id":"t029","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0008575,"pass":true}
+{"task_id":"t030","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.005545,"pass":true}
+{"task_id":"t031","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00868125,"pass":true}
+{"task_id":"t032","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.004105,"pass":true}
+{"task_id":"t033","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00341875,"pass":true}
+{"task_id":"t034","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0082075,"pass":true}
+{"task_id":"t035","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0074625,"pass":true}
+{"task_id":"t036","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.003565,"pass":true}
+{"task_id":"t037","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.02380875,"pass":true}
+{"task_id":"t038","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0200925,"pass":true}
+{"task_id":"t039","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.02404,"pass":true}
+{"task_id":"t040","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.04305125,"pass":true}
+{"task_id":"t041","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00923125,"pass":true}
+{"task_id":"t042","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00497,"pass":true}
+{"task_id":"t043","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.01587375,"pass":true}
+{"task_id":"t044","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00411875,"pass":true}
+{"task_id":"t045","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0036175,"pass":true}
+{"task_id":"t046","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.02294125,"pass":true}
+{"task_id":"t047","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0015,"pass":true}
+{"task_id":"t048","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.01836875,"pass":true}
+{"task_id":"t049","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00609125,"pass":true}
+{"task_id":"t050","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.002175,"pass":true}
+{"task_id":"t051","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.005005,"pass":true}
+{"task_id":"t052","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0329825,"pass":true}
+{"task_id":"t053","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00467625,"pass":true}
+{"task_id":"t054","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.00990875,"pass":true}
+{"task_id":"t055","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.008205,"pass":true}
+{"task_id":"t056","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.01043125,"pass":true}
+{"task_id":"t057","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.050885,"pass":true}
+{"task_id":"t058","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.0966525,"pass":true}
+{"task_id":"t059","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.05827125,"pass":true}
+{"task_id":"t060","strategy":"fixed:full-hi","config":"full-hi","reason":"fixed baseline: always routes to full-hi","escalated":false,"policy_version":"v1","cost_usd":0.02572625,"pass":true}
+{"task_id":"t001","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000085,"pass":true}
+{"task_id":"t002","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000155,"pass":true}
+{"task_id":"t003","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000008200000000000001,"pass":true}
+{"task_id":"t004","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00001025,"pass":true}
+{"task_id":"t005","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000204,"pass":true}
+{"task_id":"t006","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000006,"pass":true}
+{"task_id":"t007","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000595,"pass":false}
+{"task_id":"t008","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t009","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000007250000000000001,"pass":true}
+{"task_id":"t010","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000955,"pass":false}
+{"task_id":"t011","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t012","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t013","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000073,"pass":true}
+{"task_id":"t014","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t015","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000132,"pass":true}
+{"task_id":"t016","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000006700000000000001,"pass":true}
+{"task_id":"t017","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t018","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000143,"pass":true}
+{"task_id":"t019","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000965,"pass":true}
+{"task_id":"t020","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000017650000000000002,"pass":true}
+{"task_id":"t021","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000007850000000000001,"pass":false}
+{"task_id":"t022","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000244,"pass":true}
+{"task_id":"t023","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000025050000000000006,"pass":true}
+{"task_id":"t024","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000675,"pass":true}
+{"task_id":"t025","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000021900000000000004,"pass":true}
+{"task_id":"t026","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000895,"pass":true}
+{"task_id":"t027","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000006650000000000001,"pass":false}
+{"task_id":"t028","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00001805,"pass":true}
+{"task_id":"t029","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000399,"pass":false}
+{"task_id":"t030","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000023400000000000003,"pass":true}
+{"task_id":"t031","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00001445,"pass":true}
+{"task_id":"t032","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000106,"pass":false}
+{"task_id":"t033","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000875,"pass":false}
+{"task_id":"t034","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000211,"pass":true}
+{"task_id":"t035","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000019700000000000005,"pass":true}
+{"task_id":"t036","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000358,"pass":true}
+{"task_id":"t037","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00007315,"pass":true}
+{"task_id":"t038","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0001253,"pass":true}
+{"task_id":"t039","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00011559999999999999,"pass":true}
+{"task_id":"t040","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00019645,"pass":true}
+{"task_id":"t041","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t042","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000248,"pass":true}
+{"task_id":"t043","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000023350000000000002,"pass":true}
+{"task_id":"t044","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000011150000000000002,"pass":false}
+{"task_id":"t045","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000016700000000000003,"pass":false}
+{"task_id":"t046","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000022450000000000004,"pass":false}
+{"task_id":"t047","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000088,"pass":false}
+{"task_id":"t048","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000017950000000000003,"pass":false}
+{"task_id":"t049","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00007405000000000001,"pass":true}
+{"task_id":"t050","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000102,"pass":true}
+{"task_id":"t051","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000021,"pass":false}
+{"task_id":"t052","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.0000105,"pass":false}
+{"task_id":"t053","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000825,"pass":false}
+{"task_id":"t054","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00001355,"pass":false}
+{"task_id":"t055","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.000024200000000000002,"pass":true}
+{"task_id":"t056","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00000765,"pass":false}
+{"task_id":"t057","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00034940000000000004,"pass":true}
+{"task_id":"t058","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00031130000000000003,"pass":true}
+{"task_id":"t059","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00051725,"pass":false}
+{"task_id":"t060","strategy":"cascade","config":"nano","reason":"structural check passed on first attempt (nano; 1 hop paid)","escalated":false,"policy_version":"v1","cost_usd":0.00033105000000000005,"pass":true}
+{"task_id":"t001","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0000085,"pass":true}
+{"task_id":"t002","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000675,"pass":true}
+{"task_id":"t003","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000008200000000000001,"pass":true}
+{"task_id":"t004","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00001025,"pass":true}
+{"task_id":"t005","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000204,"pass":true}
+{"task_id":"t006","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000006,"pass":true}
+{"task_id":"t007","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00000595,"pass":false}
+{"task_id":"t008","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t009","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000007250000000000001,"pass":true}
+{"task_id":"t010","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00000955,"pass":false}
+{"task_id":"t011","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000138,"pass":true}
+{"task_id":"t012","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t013","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000073,"pass":true}
+{"task_id":"t014","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t015","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000132,"pass":true}
+{"task_id":"t016","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000006700000000000001,"pass":true}
+{"task_id":"t017","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000011100000000000002,"pass":true}
+{"task_id":"t018","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0000143,"pass":true}
+{"task_id":"t019","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00000965,"pass":true}
+{"task_id":"t020","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00007625,"pass":true}
+{"task_id":"t021","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000007850000000000001,"pass":false}
+{"task_id":"t022","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000244,"pass":true}
+{"task_id":"t023","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000025050000000000006,"pass":true}
+{"task_id":"t024","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00000675,"pass":true}
+{"task_id":"t025","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000935,"pass":true}
+{"task_id":"t026","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00000895,"pass":true}
+{"task_id":"t027","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000006650000000000001,"pass":false}
+{"task_id":"t028","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00001805,"pass":true}
+{"task_id":"t029","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0000399,"pass":false}
+{"task_id":"t030","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000023400000000000003,"pass":true}
+{"task_id":"t031","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00001445,"pass":true}
+{"task_id":"t032","strategy":"classifier","config":"nano","reason":"classifier: score 0 in easy band (0 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000106,"pass":false}
+{"task_id":"t033","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00000875,"pass":false}
+{"task_id":"t034","strategy":"classifier","config":"mini","reason":"classifier: score 4 in medium band (easy_max 2 < 4 < hard_min 5); routed to mini (middle ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0001055,"pass":true}
+{"task_id":"t035","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000019700000000000005,"pass":true}
+{"task_id":"t036","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000358,"pass":true}
+{"task_id":"t037","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00560875,"pass":true}
+{"task_id":"t038","strategy":"classifier","config":"full","reason":"classifier: score 6 in hard band (6 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0060025,"pass":true}
+{"task_id":"t039","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0025,"pass":true}
+{"task_id":"t040","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00540125,"pass":true}
+{"task_id":"t041","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000010850000000000001,"pass":false}
+{"task_id":"t042","strategy":"classifier","config":"mini","reason":"classifier: score 4 in medium band (easy_max 2 < 4 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000098,"pass":true}
+{"task_id":"t043","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.000023350000000000002,"pass":true}
+{"task_id":"t044","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000011150000000000002,"pass":false}
+{"task_id":"t045","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000016700000000000003,"pass":false}
+{"task_id":"t046","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00021825,"pass":true}
+{"task_id":"t047","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000044,"pass":false}
+{"task_id":"t048","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00008975,"pass":true}
+{"task_id":"t049","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00007405000000000001,"pass":true}
+{"task_id":"t050","strategy":"classifier","config":"mini","reason":"classifier: score 4 in medium band (easy_max 2 < 4 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000051,"pass":true}
+{"task_id":"t051","strategy":"classifier","config":"mini","reason":"classifier: score 3 in medium band (easy_max 2 < 3 < hard_min 5); routed to mini (middle ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000105,"pass":false}
+{"task_id":"t052","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.0000105,"pass":false}
+{"task_id":"t053","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00000825,"pass":false}
+{"task_id":"t054","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.00001355,"pass":false}
+{"task_id":"t055","strategy":"classifier","config":"nano","reason":"classifier: score 2 in easy band (2 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.000024200000000000002,"pass":true}
+{"task_id":"t056","strategy":"classifier","config":"nano","reason":"classifier: score 1 in easy band (1 <= easy_max 2); routed to nano (first ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00000765,"pass":false}
+{"task_id":"t057","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.007165,"pass":true}
+{"task_id":"t058","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.0249925,"pass":true}
+{"task_id":"t059","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); eval half (held-out)","escalated":false,"policy_version":"v1","cost_usd":0.01239125,"pass":true}
+{"task_id":"t060","strategy":"classifier","config":"full","reason":"classifier: score 5 in hard band (5 >= hard_min 5); routed to full (last ladder rung); train half (in-sample)","escalated":false,"policy_version":"v1","cost_usd":0.00822625,"pass":true}

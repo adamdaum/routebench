@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Cost quality frontier: one point per routing strategy plus the oracle bound" font-family="system-ui, sans-serif">
+  <rect x="0" y="0" width="800" height="500" fill="#fcfcfb"/>
+  <text x="70" y="30" font-size="16" font-weight="600" fill="#0b0b0b">Cost / quality frontier</text>
+  <circle class="legend-swatch" cx="76.00" cy="48.00" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text x="88" y="52" font-size="12" fill="#52514e">fixed baseline</text>
+  <circle class="legend-swatch" cx="206.00" cy="48.00" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+  <text x="218" y="52" font-size="12" fill="#52514e">adaptive strategy</text>
+  <polygon class="legend-swatch" points="356.00,41.00 363.00,48.00 356.00,55.00 349.00,48.00" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+  <text x="368" y="52" font-size="12" fill="#52514e">oracle (upper bound)</text>
+  <text x="70.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.000000</text>
+  <line x1="210.00" y1="70" x2="210.00" y2="440" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="210.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.150052</text>
+  <line x1="350.00" y1="70" x2="350.00" y2="440" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="350.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.300103</text>
+  <line x1="490.00" y1="70" x2="490.00" y2="440" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="490.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.450155</text>
+  <line x1="630.00" y1="70" x2="630.00" y2="440" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="630.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.600206</text>
+  <line x1="770.00" y1="70" x2="770.00" y2="440" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="770.00" y="460" font-size="11" fill="#898781" text-anchor="middle">0.750258</text>
+  <text x="62" y="444.00" font-size="11" fill="#898781" text-anchor="end">0.0%</text>
+  <line x1="70" y1="347.50" x2="770" y2="347.50" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="62" y="351.50" font-size="11" fill="#898781" text-anchor="end">25.0%</text>
+  <line x1="70" y1="255.00" x2="770" y2="255.00" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="62" y="259.00" font-size="11" fill="#898781" text-anchor="end">50.0%</text>
+  <line x1="70" y1="162.50" x2="770" y2="162.50" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="62" y="166.50" font-size="11" fill="#898781" text-anchor="end">75.0%</text>
+  <line x1="70" y1="70.00" x2="770" y2="70.00" stroke="#e1e0d9" stroke-width="1"/>
+  <text x="62" y="74.00" font-size="11" fill="#898781" text-anchor="end">100.0%</text>
+  <line x1="70" y1="70" x2="70" y2="440" stroke="#c3c2b7" stroke-width="1"/>
+  <line x1="70" y1="440" x2="770" y2="440" stroke="#c3c2b7" stroke-width="1"/>
+  <text x="420.00" y="486" font-size="12" fill="#898781" text-anchor="middle">total_cost_usd</text>
+  <text x="20" y="255.00" font-size="12" fill="#898781" text-anchor="middle" transform="rotate(-90 20 255.00)">pass_rate</text>
+  <circle class="point" cx="72.65" cy="193.33" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="81.65" y="197.33" font-size="11" fill="#52514e" text-anchor="start">fixed:nano</text>
+  <circle class="point" cx="81.28" cy="156.33" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="90.28" y="160.33" font-size="11" fill="#52514e" text-anchor="start">fixed:mini</text>
+  <circle class="point" cx="118.33" cy="70.00" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="127.33" y="74.00" font-size="11" fill="#52514e" text-anchor="start">fixed:mini-hi</text>
+  <circle class="point" cx="230.32" cy="70.00" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="239.32" y="74.00" font-size="11" fill="#52514e" text-anchor="start">fixed:full</text>
+  <circle class="point" cx="706.36" cy="70.00" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="697.36" y="74.00" font-size="11" fill="#52514e" text-anchor="end">fixed:full-hi</text>
+  <circle class="point" cx="72.65" cy="193.33" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="81.65" y="197.33" font-size="11" fill="#52514e" text-anchor="start">cascade</text>
+  <circle class="point" cx="138.93" cy="174.83" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="147.93" y="178.83" font-size="11" fill="#52514e" text-anchor="start">classifier</text>
+  <polygon class="point" points="80.03,63.00 87.03,70.00 80.03,77.00 73.03,70.00" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+  <text class="point-label" x="89.03" y="74.00" font-size="11" fill="#52514e" text-anchor="start">oracle</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "nano": { "in_per_1m": 0.05, "out_per_1m": 0.4 },
+  "mini": { "in_per_1m": 0.25, "out_per_1m": 2.0 },
+  "mini-hi": { "in_per_1m": 0.25, "out_per_1m": 2.0 },
+  "full": { "in_per_1m": 1.25, "out_per_1m": 10.0 },
+  "full-hi": { "in_per_1m": 1.25, "out_per_1m": 10.0 }
+}

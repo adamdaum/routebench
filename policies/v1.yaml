@@ -1,0 +1,30 @@
+# Routebench routing policy v1.
+# Parsed by src/core/policy.ts (YAML subset: # comments, 2-space indentation,
+# block lists — no flow collections, anchors, or block scalars).
+
+version: v1
+
+cascade:
+  # Configs tried cheapest-first; escalation walks this ladder in order.
+  ladder:
+    - nano
+    - mini
+    - full
+  structural_check:
+    # Minimum trimmed response length for exact/contains_all rungs to count as
+    # structurally sound. 1 = any non-empty response: exact answers can be a
+    # single character, so a higher floor would force spurious escalations.
+    min_length: 1
+
+classifier:
+  # PRNG seed for the train/eval split (all randomness is seeded).
+  seed: 42
+  # Fraction of tasks assigned to the training half; the rest is held out.
+  train_split: 0.5
+  # Difficulty-score bands (score range 0-13; the v1 task set lands in 0-6):
+  #   score <= easy_max            -> first ladder rung  (42 of the 60 tasks)
+  #   easy_max < score < hard_min  -> middle ladder rung (10 of the 60 tasks)
+  #   score >= hard_min            -> last ladder rung   ( 8 of the 60 tasks)
+  thresholds:
+    easy_max: 2
+    hard_min: 5

@@ -1,0 +1,29 @@
+{
+  "name": "routebench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline benchmark comparing LLM routing strategies against a labeled task set, with a replayable cache and an oracle bound",
+  "author": "Adam Daum",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adamdaum/routebench.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "tsx --test \"test/*.test.ts\"",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "openai": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  }
+}

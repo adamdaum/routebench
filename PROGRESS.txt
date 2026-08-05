@@ -1,0 +1,331 @@
+Routebench — PLAN.md execution progress
+========================================
+One entry per task, appended when the task is completed.
+Working agreement: one task at a time, fresh implementation subagent per task,
+standing review-agent verdict before commit, atomic commit per task.
+
+[2026-08-02] Task 1 — Commit PLAN.md — DONE. PLAN.md was committed at repo root
+  (commit 995cde4, authored by the user). Verified with `git show --stat HEAD`.
+
+[2026-08-02] Task 2 — npm scaffolding — DONE. package.json (type: module, node>=22,
+  dep openai; devDeps typescript/tsx/@types/node; scripts start/test/build) +
+  .gitignore (node_modules/) + package-lock.json. `npm install` clean, 0 vulns.
+  Test glob `tsx --test "test/*.test.ts"` validated on Windows incl. decoy proof
+  that data/unit-tests/ fixtures are excluded. Review verdict: PASS.
+
+[2026-08-02] Task 3 — tsconfig + shared contract types — DONE. tsconfig.json
+  (strict, NodeNext, ES2022, outDir dist) + src/core/types.ts encoding all
+  binding contracts (ConfigId, Task union, GraderName, CacheEntry, CacheIndex,
+  Decision, DecisionRow, Strategy, Policy, UnitTestRunner). `npm run build`
+  clean. dist/ added to .gitignore (reviewer-approved fallout). Review: PASS.
+
+[2026-08-02] Task 4 — The four graders — DONE. src/core/graders.ts (pure;
+  exact/json_schema/contains_all/unit_test + exported extractCodeBlock +
+  gradeResponse dispatcher; unit_test via injected runner) + test/graders.test.ts
+  (48 tests). npm test 48/48 green; npm run build clean. Review: PASS.
+  ⚠ PENDING HUMAN RULING: json_schema falls back to parsing the first fenced
+  code block when the raw response is not valid JSON (documented in
+  gradeJsonSchema; shifts ground-truth pass bits; trivially revertible).
+  Also note Ambiguity 11 ruling applied: arrays are strict deep-equality
+  islands (no subset matching inside arrays).
+
+[2026-08-02] Task 5 — Task parsing + validation + draft marker — DONE.
+  src/core/tasks.ts (pure parseTasks/isDraft, TaskValidationError with
+  line+id context, duplicate-id rejection, grader-specific expected shapes)
+  + test/tasks.test.ts (45 tests). npm test 93/93 green; build clean.
+  Review: PASS.
+
+[2026-08-02] Task 6 — Metrics + oracle — DONE. src/core/metrics.ts (oracle w/
+  table-order tie-break; pass_rate, total_cost, nearest-rank p50/p95 w/
+  both-hop summing for escalations; over/under-routing per Ambiguity 7 rulings
+  incl. 7c neither-bucket; regret = summed-cost ratio per Ambiguity 12;
+  computeOracleMetrics row; MetricsError on inconsistent input) +
+  test/metrics.test.ts (42 tests, hand-computed 6-task fixture with exact
+  numbers; reviewer independently re-derived all of them). npm test 135/135;
+  build clean. Review: PASS. Note: over-routing requires the chosen config to
+  have passed — the only coherent reading of ruling 7c.
+
+[2026-08-02] Task 7 — Policy load + validation — DONE. src/core/policy.ts
+  (pure parsePolicy; hand-rolled YAML subset per Ambiguity 10 — scalars,
+  2-space nested maps, block string lists, comments; JSON accepted; flow
+  collections/anchors/block scalars/tabs/null rejected with targeted errors;
+  version mandatory; unknown keys rejected with key paths; cascade+classifier
+  both required; __proto__ hardening) + test/policy.test.ts (78 tests).
+  npm test 213/213; build clean. Review: PASS.
+
+[2026-08-02] Task 8 — 20 easy tasks (DRAFT) — DONE. data/tasks.jsonl created
+  with draft marker + t001–t020 (easy; 7 exact / 7 json_schema / 6
+  contains_all; extraction/classification/format conversion; authored by
+  direct file edit, no API/generator). Expected values machine-verified via
+  the real graders (pass + near-miss-fail simulated); reviewer hand-verified
+  all 20. test/task-set.test.ts added (7 tests). npm test 220/220. Review:
+  PASS. NOTE: draft marker stays until human sign-off (task 28 gate).
+
+[2026-08-02] Task 9 — 16 medium tasks t021–t036 (DRAFT) — DONE. Deterministic
+  graders only (6 exact / 5 json_schema / 5 contains_all): code-output
+  prediction, regex truth table, date/leap-year arithmetic, ROT13, JSON
+  transforms, CSV aggregation, unit-price comparison. All expected values
+  recomputed from shipped prompt text; near-miss failures confirmed via real
+  graders; reviewer re-derived all 16 by hand. task-set test tightened.
+  npm test 222/222. Review: PASS. Human-gate flag: short needles t023 "11",
+  t030 "1:50" carry minor false-positive risk — eyeball during verification.
+
+[2026-08-02] Task 10 — 16 hard tasks t041–t056 (DRAFT) — DONE. Deterministic
+  graders (6 exact / 5 json_schema / 5 contains_all): sort-trap, stack machine,
+  inclusion-exclusion, instruction trap, shortest path (uniqueness proven by
+  exhaustive enumeration), register machine, leap-year date chain, recurrence,
+  CRT congruences, precedence. Ground truth recomputed programmatically incl.
+  brute-force uniqueness proofs; reviewer re-derived all 16. Id gap t037–t040
+  reserved for task 11 unit_test tasks. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (1/8) — t037 slugify (medium, unit_test, DRAFT) — DONE.
+  +1 tasks.jsonl line + data/unit-tests/t037.test.ts (9 tests). Fixture↔runner
+  convention established: runner writes extracted code to temp
+  code-under-test.mjs, sets ROUTEBENCH_CODE_UNDER_TEST, spawns
+  `node --import tsx --test <fixture>`. Reference impl 9/9 pass, broken impl
+  fails, env-unset throws. npm test 224/224 (fixture outside glob). Review: PASS.
+
+[2026-08-02] Task 11 (2/8) — t038 formatDuration (medium, unit_test, DRAFT) —
+  DONE. +1 tasks.jsonl line + t038.test.ts (12 tests pinning padding + no day
+  rollover). Reference 12/12; unpadded impl fails exactly the 6 padding
+  boundaries. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (3/8) — t039 median (medium, unit_test, DRAFT) — DONE.
+  +1 tasks.jsonl line + t039.test.ts (11 tests: numeric-vs-lexicographic sort
+  trap, non-mutation contract, even-length mean). Reference 11/11; both wrong
+  impls fail as designed. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (4/8) — t040 parseQueryString (medium, unit_test, DRAFT)
+  — DONE. +1 tasks.jsonl line + t040.test.ts (11 tests: first-= split, +→space,
+  duplicate overwrite, empty segments). Reference and URLSearchParams-based
+  impls both 11/11; wrong impl fails 3. Medium unit_test block (t037–t040)
+  complete. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (5/8) — t057 deepMerge (hard, unit_test, DRAFT) — DONE.
+  +1 tasks.jsonl line + t057.test.ts (12 tests: object×object recursion,
+  arrays replaced whole, deep-copy independence probing six copy paths).
+  Reference 12/12; shallow-spread fails 3; shared-reference impl fails the
+  independence test. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (6/8) — t058 parseRomanNumeral (hard, unit_test, DRAFT)
+  — DONE. +1 tasks.jsonl line + t058.test.ts (17 tests; canonical-form
+  validation isolated: naive parser fails exactly the 6 throw tests).
+  npm test 224/224. Review: PASS. Human-gate note: an explicit MMMM-throws
+  test would be a cheap addition if desired.
+
+[2026-08-02] Task 11 (7/8) — t059 wildcardMatch (hard, unit_test, DRAFT) —
+  DONE. +1 tasks.jsonl line + t059.test.ts (20 tests: star backtracking trap,
+  escape sequences incl. \\ and trailing-lone-backslash throws, anchoring,
+  case sensitivity). Escaping round-trip proven; reviewer re-implemented from
+  the prompt alone and passed 20/20. npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 11 (8/8) — t060 mergeIntervals (hard, unit_test, DRAFT) —
+  DONE. +1 tasks.jsonl line + t060.test.ts (15 tests: closed-interval touching
+  merges, zero-length intervals, transitive chains, non-mutation AND
+  no-shared-reference probes separated). Reference 15/15; both wrong impls
+  fail exactly their designed tests. TASK 11 COMPLETE — 60-task set fully
+  authored (20/20/20, 8 unit_test fixtures). npm test 224/224. Review: PASS.
+
+[2026-08-02] Task 12 — Final task-set distribution assertions — DONE.
+  test/task-set.test.ts tightened: exactly 60, 20/20/20 per tier, every
+  grader ≥8 (exact 19 / json_schema 17 / contains_all 16 / unit_test 8),
+  8 unit_test fixtures exist on disk, ids sequential t001–t060, contiguous
+  tier blocks. npm test 231/231; build clean. Review: PASS.
+  >>> SECTION C GATE (human): hand-verify every `expected` value in
+  data/tasks.jsonl. Draft marker stays until explicit sign-off (task 28). <<<
+
+[2026-08-02] Task 13 — Fixed baselines — DONE. src/core/strategies/fixed.ts
+  (createFixedStrategy + createAllFixedStrategies; 5 anchors fixed:nano…
+  fixed:full-hi in table order; never escalate; input-independent) +
+  test/fixed.test.ts (8 tests). npm test 239/239; build clean. Review: PASS.
+
+[2026-08-02] Task 14 — Cascade — DONE. src/core/strategies/cascade.ts
+  (walks policy ladder; structural gate per grader type — json_schema
+  raw-then-fenced JSON.parse, unit_test fence-present, exact/contains_all
+  non-empty + optional min_length; NEVER reads the pass bit — Ambiguity 3
+  verified mechanically by reviewer; missing cache entry = failure; last
+  rung unconditional; escalated iff chosen != first) + test/cascade.test.ts
+  (26 tests incl. both required escalation triggers and label-leak guards).
+  Reviewer nit fixed inline (CascadeError name). npm test 265/265; build
+  clean. Review: PASS.
+
+[2026-08-02] Task 15 — Classifier router — DONE. src/core/strategies/
+  classifier.ts (prompt-feature difficulty score — length bands, code fence,
+  JSON marker, keywords, digit density, sentence count; NEVER task.tier,
+  verified mechanically; seeded per-task split via mulberry32(seed XOR
+  fnv1a32(id)) — order-independent, zero overlap; no runtime learning, so
+  holdout is honest by construction; isTrainTask exported for Ambiguity-5
+  footnote; bands map to policy ladder first/middle/last) +
+  test/classifier.test.ts (41 tests incl. real-60-task split checks).
+  npm test 306/306; build clean. Review: PASS.
+
+[2026-08-02] Task 16 — Strategy registry — DONE. src/core/strategies/index.ts
+  (createAllStrategies → 7 strategies: 5 fixed table-order + cascade +
+  classifier; live assertUniqueNames guard w/ StrategyRegistryError; oracle
+  deliberately absent; full re-export surface) + test/strategies-registry
+  .test.ts (13 tests). npm test 319/319; build clean. Review: PASS.
+
+[2026-08-02] Task 17 — Offline evaluation — DONE. src/core/evaluate.ts
+  (pure evaluate(); hop reconstruction = ladder prefix per Ambiguity 4 with
+  off-ladder guard; escalated rows sum ALL hop costs, pass from final config;
+  canonical decisions.jsonl string: strategy-major order, schema key order,
+  LF + trailing newline, no timestamps; Ambiguity-5 heldOut footnote for the
+  classifier) + test/replay.test.ts (26 tests incl. the non-negotiable
+  byte-identical replay over the real registry + real 60 tasks). npm test
+  345/345; build clean. Review: PASS. Section D complete.
+
+[2026-08-02] Task 18 — Model config + price data — DONE. data/configs.json
+  (5 configs exactly per CLAUDE.md table; api_version top-level per
+  Assumptions) + data/prices.json (PLACEHOLDER rates — nano 0.05/0.40,
+  mini(-hi) 0.25/2.00, full(-hi) 1.25/10.00 per 1M). npm test 345/345.
+  Review: PASS.
+  ⚠ PENDING HUMAN CONFIRMATION before real `run`: prices.json rates,
+  api_version (2024-10-21), and deployment names vs the actual Azure
+  resource. Every cost number depends on these. README (task 27) must
+  repeat this warning.
+
+[2026-08-02] Task 19 — Cache adapter + idempotency — DONE. src/adapters/
+  cache.ts (parseCacheContent strict schema w/ line numbers, unknown keys +
+  duplicates rejected; buildCacheIndex; readCacheIndex missing-file ⇒ empty;
+  missingPairs idempotency driver; appendCacheEntry canonical LF line;
+  writeDecisionsFile full rewrite) + test/cache.test.ts (49 tests incl. the
+  non-negotiable fully-cached ⇒ empty plan). Deviation accepted by reviewer:
+  tsconfig gained "types": ["node"] (first src/ node-builtin import; build
+  could not pass otherwise). npm test 394/394; build clean. Review: PASS.
+
+[2026-08-02] Task 20 — Unit-test runner — DONE. src/adapters/unit-test-
+  runner.ts (spawnSync node --import tsx --test; temp code-under-test.mjs +
+  ROUTEBENCH_CODE_UNDER_TEST; repo-root child cwd; 30s timeout → false;
+  spawn-level failure → typed RunnerError to avoid poisoning ground truth;
+  temp dirs always cleaned) + test/unit-test-runner.test.ts (8 tests, own
+  temp fixtures). KEY FIX: NODE_TEST_* env vars stripped from the child —
+  inherited NODE_TEST_CONTEXT made the child exit 0 without running anything
+  (silent false PASS). Reviewer proved end-to-end compat against the real
+  t037 fixture. npm test 402/402; build clean. Review: PASS.
+
+[2026-08-02] Task 21 — Azure OpenAI adapter — DONE. src/adapters/openai.ts
+  (ONLY file importing 'openai', verified repo-wide; injected ChatClient +
+  clock + sleep; reasoning_effort omitted for "none"; cost = (in×in_per_1m +
+  out×out_per_1m)/1e6; backoff = initial + 3 retries 1s/2s/4s w/ AdapterError
+  after exhaustion; latency = successful attempt only; strict configs/prices
+  validation + boundary readers; MissingEnvironmentError for absent env) +
+  test/openai-adapter.test.ts (55 tests, fake client only — zero network).
+  npm test 457/457; build clean. Review: PASS.
+
+[2026-08-02] Task 22 — CLI: run — DONE. src/index.ts (wiring only; usage
+  lists run/eval/report; draft refusal BEFORE any config/env/client work —
+  verified free: real `npm start -- run` exits 1 with "no API call was made;
+  nothing was spent"; empty plan exits 0 without client construction; grades
+  at write time incl. unit_test runner; per-pair append = resumable; Adapter
+  Error aborts with resume hint) + test/cli.test.ts (8 subprocess tests in
+  temp cwds, credential-stripped). eval/report stubs exit non-zero until
+  tasks 24/26. npm test 465/465; build clean. Review: PASS.
+
+[2026-08-02] Task 23 — Policy v1 — DONE. policies/v1.yaml (version v1;
+  ladder nano→mini→full; min_length 1 — justified, t007's answer is "6";
+  classifier seed 42 / train_split 0.5 / easy_max 2 / hard_min 5 — real
+  60-task score distribution computed: scores 0–6, bands 42/10/8, none
+  empty; reviewer reproduced the distribution) + 5 new tests loading the
+  real file. npm test 470/470; build clean. Review: PASS.
+
+[2026-08-02] Task 24 — CLI: eval — DONE. src/index.ts extended (eval
+  [--policy path], default v1; no-cache (missing OR empty) → clean
+  "run first" error before evaluating; full-rewrite decisions.jsonl;
+  fixed-width comparison table w/ oracle row, classifier held-out footnote,
+  allFailCount note; NO API path — verified structurally + credential-
+  stripped tests) + 8 new CLI subprocess tests incl. byte-stable
+  decisions.jsonl across two invocations; reviewer re-derived all fixture
+  table numbers. Real `npm start -- eval` gives the clean no-cache error.
+  npm test 477/477; build clean. Review: PASS.
+
+[2026-08-02] Task 25 — Report generator (pure) — DONE. src/core/report.ts
+  (renderFrontierSvg: x=cost, y=pass_rate, one labeled point per strategy +
+  oracle diamond, zero-cost degenerate guard, escapeXml, no timestamps;
+  renderSummaryMarkdown: CLI-consistent table + held-out footnote + all-fail
+  note + frontier explainer) + test/report.test.ts (27 tests incl. real-
+  evaluate() integration: 8 points / 8 rows). Reviewer proved SVG well-
+  formedness with a strict tokenizer. npm test 504/504; build clean.
+  Review: PASS.
+
+[2026-08-03] Task 26 — CLI: report — DONE. src/index.ts extended (report
+  [--policy]; gates on data/decisions.jsonl existence to enforce
+  run→eval→report; re-runs pure evaluate() since decisions.jsonl cannot
+  reconstruct EvaluationResult per Ambiguity 4 — determinism makes the
+  re-render identical; writes reports/frontier.svg + reports/summary.md;
+  shared prerequisite helpers keep eval/report in lockstep) + 3 new CLI
+  tests (pipeline, byte-identical outputs) + usage updated. Real
+  `npm start -- report` gives the clean "run eval first" error.
+  npm test 507/507; build clean. Review: PASS.
+
+[2026-08-03] Task 27 — README — DONE. README.md documents one-command usage
+  for run/eval/report (verified against live `npm start` usage), setup + env
+  vars (run-only), 300-call cost note, the draft-marker gate, the placeholder
+  warnings (prices/api_version/deployments), frozen-at-write-time cache
+  semantics, architecture tree, determinism guarantees, testing. Explicitly
+  states no benchmark results exist yet. npm test 507/507; build clean.
+  Review: PASS. All agent-executable tasks (1–27) are now COMPLETE.
+
+[2026-08-03] FINAL VERIFICATION PASS (free checks only):
+  npm test 507/507 green · npm run build clean · `npm start` prints usage ·
+  `npm start -- run` refuses on the draft marker (exit 1, zero spend) ·
+  `npm start -- eval` clean "no cache — run first" error ·
+  `npm start -- report` clean "no decisions — run eval first" error.
+
+[2026-08-03] Task 28 — Remove the draft marker — BLOCKED ON HUMAN.
+  Per PLAN.md's Section-F gate and CLAUDE.md ("never mark the task set final
+  agent-side"), this happens only after YOU hand-verify all 60 `expected`
+  values in data/tasks.jsonl and give sign-off. Verification aids: every
+  expected value was machine-checked during authoring and independently
+  re-derived by the review agent; specific eyeball flags are recorded above
+  (t023 "11" / t030 "1:50" short needles; t058 optional MMMM test; task 4's
+  json_schema fenced-block fallback ruling).
+
+[2026-08-03] Task 29 — End-to-end Definition of Done — BLOCKED ON HUMAN
+  (depends on task 28 + Azure credentials + confirmed prices/api_version/
+  deployment names; executes 300 paid API calls). Sequence once unblocked:
+  run → run again (expect "0 executed") → eval → report → npm test +
+  npm run build.
+
+STATUS: Tasks 1–27 fully complete, reviewed, and committed atomically.
+All tests green (507/507). Awaiting human: expected-value verification,
+placeholder confirmation, task 28 sign-off, then task 29.
+
+[2026-08-04] HUMAN VERIFICATION COMPLETED — Task 28 UNBLOCKED AND EXECUTED.
+  Ground truth verified via offline triage script (no API calls): 56/60
+  expected values machine-recomputed with independent code, 0 mismatches;
+  all 8 unit_test fixtures pass a reference solution and fail an empty
+  module. The 4 judgment tasks (t008, t013, t019, t050) confirmed by hand.
+  Rulings given: short contains_all needles accepted as-is (t009/t023/t026/
+  t030/t049/t055); json_schema fenced-block fallback KEPT; t058 MMMM-throws
+  test ADDED to the fixture.
+
+[2026-08-04] Ruling — reasoning_effort "none" now sends "minimal".
+  gpt-5-family models default to MEDIUM effort when the parameter is absent,
+  which would silently run nano/mini at medium reasoning and compress the
+  cost/quality spread the benchmark measures. buildChatRequest now translates
+  "none" → "minimal"; configs.json values are unchanged.
+
+[2026-08-04] Azure infra created: Azure OpenAI resource (S0) with deployments
+  gpt-5-nano / gpt-5-mini / gpt-5 (2025-08-07, GlobalStandard, 50K TPM);
+  endpoint + key supplied via env vars, never stored in the repo. configs.json
+  api_version 2024-10-21 → 2025-01-01-preview (reasoning_effort support);
+  prices.json confirmed against real gpt-5 family list prices, unchanged.
+
+[2026-08-04] Task 28 — Remove the draft marker — DONE. Marker line removed
+  from data/tasks.jsonl; task-set tests flipped to assert FINAL state.
+  npm test 507/507 green, npm run build clean.
+
+STATUS: Task 29 is the only remaining step: set AZURE_OPENAI_ENDPOINT +
+AZURE_OPENAI_API_KEY, then run → run (expect 0 executed) → eval → report →
+npm test + npm run build. ~300 paid API calls.
+
+[2026-08-04] Task 29 — End-to-end Definition of Done — DONE.
+  run: 300/300 executed against the Azure OpenAI deployments;
+  run again: "all 300 pairs cached, 0 executed, 300 skipped" (idempotency
+  proven). eval: comparison table over 7 strategies + oracle; decisions.jsonl
+  420 rows. report: reports/frontier.svg + reports/summary.md. npm test
+  507/507 green; npm run build clean. Headlines: mini-hi is the cheapest
+  100%-pass fixed config ($0.052); oracle passes 100% at $0.011; cascade
+  never escalated (structural checks pass on well-formed wrong answers —
+  the documented limitation of ambiguity-3's structural-check design).
+  ALL PLAN TASKS COMPLETE.
